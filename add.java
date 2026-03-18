@@ -7,7 +7,7 @@ public class Add {
         // Calculate the sum using the addition operator (+)
         int sum = num1 + num2;
 
-        // Print the result to the console
+        // Print the result to the con
         System.out.println("The sum of " + num1 + " and " + num2 + " is: " + sum);
     }
 }
