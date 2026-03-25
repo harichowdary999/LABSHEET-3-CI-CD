@@ -37,7 +37,7 @@ public class BasicCalculator {
                 System.out.println(num1 + " / " + num2 + " = " + result);
                 break;
             default:
-                System.out.println("Invalid operator. Please use +, -, *, or /."); // Handle invalid input
+                System.out.println("Invalid operator please use . Please use +, -, *, or /."); // Handle invalid input
                 break;
         }
 
